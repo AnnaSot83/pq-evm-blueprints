@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib's calldata floor never applies EIP-8141's lower rate for protocol-verifier proof bytes",
       "targets": "EthLib.Serialization.Rlp.RlpError EthLib.Execution.Transactions.FrameIntrinsicGas EthLib.Execution.Transactions.frameIntrinsicGas EthLib.Base.Fork.glamsterdam EthLib.Execution.FrameTransactions.FrameTransaction EthLib.Base.U256",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4632-386054991cf4-0c58b0a7f115.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50826618958",
-      "updatedAt": "2026-12-21T17:12:47.311Z",
+      "updatedAt": "2026-12-21T17:12:53.497Z",
       "commentId": 7892307599,
       "githubAuthorId": 19184636,
       "prCreatedAt": "2026-12-20T18:37:54Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-21T17:12:53.497Z"
     },
     {
       "id": "pr-4631-5ab87ce7a9d0-599aa715aaa8",
