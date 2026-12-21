@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib EIP-8070 custody adoption exact frontier: answer invariance, held set iff, identity iff, error answers still adopt",
       "targets": "EthLib.Engine.Node EthLib.Engine.Node.Builder EthLib.Engine.EngineError EthLib.Engine.ForkchoiceUpdatedResponse EthLib.Engine.Node.forkchoiceUpdatedCustodyStep EthLib.Engine.Node.forkchoiceUpdatedStep EthLib.Engine.Node.custody",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4634-50d2921f6eb4-9aa1a447918c.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50826618958",
-      "updatedAt": "2026-12-21T17:24:42.494Z",
+      "updatedAt": "2026-12-21T17:24:48.775Z",
       "commentId": 7892355747,
       "githubAuthorId": 354909917,
       "prCreatedAt": "2026-12-20T18:40:31Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-21T17:24:48.775Z"
     },
     {
       "id": "pr-4635-4f6b6ee6df23-efe1f3755497",
