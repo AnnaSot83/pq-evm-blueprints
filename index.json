@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Complete 3-branch EthLib Uvarint.decode iff, sharp 9-byte/2^63 frontier, and 2^64 encode wrap witness",
       "targets": "EthLib.Networking.Encoding.Uvarint.UvarintError EthLib.Networking.Encoding.Uvarint.decode EthLib.Networking.Encoding.Varint.VarintError EthLib.Networking.Encoding.Varint.decode EthLib.Networking.Encoding.Varint.split",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4631-5ab87ce7a9d0-599aa715aaa8.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50826618958",
-      "updatedAt": "2026-12-21T17:10:59.129Z",
+      "updatedAt": "2026-12-21T17:11:06.355Z",
       "commentId": 7892249934,
       "githubAuthorId": 224195340,
       "prCreatedAt": "2026-12-20T18:34:31Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-21T17:11:06.355Z"
     },
     {
       "id": "pr-4632-386054991cf4-0c58b0a7f115",
