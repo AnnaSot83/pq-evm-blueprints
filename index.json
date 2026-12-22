@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact frontier of EthLib era history file decoding: group partition, block matching, and first-failure gate precedence",
       "targets": "EthLib.Consensus.History.Located EthLib.Serialization.E2store.Record EthLib.Consensus.History.EraError EthLib.Consensus.AccessorError EthLib.Consensus.Root EthLib.Serialization.E2store.Index EthLib.Consensus.Preset EthLib.Consensus.Config",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4660-947d9fee18b1-47e680e03263.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50930560824",
-      "updatedAt": "2026-12-22T01:36:38.099Z",
+      "updatedAt": "2026-12-22T01:36:43.161Z",
       "commentId": 7894234236,
       "githubAuthorId": 283380234,
       "prCreatedAt": "2026-12-20T20:39:52Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T01:36:43.161Z"
     },
     {
       "id": "pr-4659-ace75852054d-221f4e311d68",
