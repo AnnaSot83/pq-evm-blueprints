@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact EthLib message-call gas frontier: EIP-150 63/64 cap, unaffordable and pre-Tangerine bypass (formal)",
       "targets": "EthLib.Base.Fork EthLib.Base.U256 GE.ge EthLib.Base.Fork.instLE EthLib.Base.Fork.tangerineWhistle EthLib.Execution.Evm.MessageCallGas EthLib.Execution.Evm.messageCallGas EthLib.Execution.Evm.MessageCallGas.cost Min.min",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4754-7338bdc03c44-1389e8bb5ea6.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50972937073",
-      "updatedAt": "2026-12-22T06:45:29.598Z",
+      "updatedAt": "2026-12-22T06:45:34.919Z",
       "commentId": 7938781354,
       "githubAuthorId": 280230804,
       "prCreatedAt": "2026-12-21T06:08:42Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T06:45:34.919Z"
     },
     {
       "id": "pr-4750-08ae29b9ce31-e4a8601a7e97",
