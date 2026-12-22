@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Comparing EIP-8261 gas recommendations at activation epochs suffices for all epochs",
       "targets": "EthLib.Consensus.Config EthLib.Consensus.Config.gasLimitScheduleValid EthLib.Consensus.GasLimitScheduleEntry EthLib.Consensus.Config.GAS_LIMIT_SCHEDULE EthLib.Consensus.Config.getScheduledGasLimit",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4641-6e82e873c575-b8c40b4ee0be.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50930479363",
-      "updatedAt": "2026-12-22T00:12:00.415Z",
+      "updatedAt": "2026-12-22T00:12:05.792Z",
       "commentId": 7902993445,
       "githubAuthorId": 96245004,
       "prCreatedAt": "2026-12-20T18:57:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T00:12:05.792Z"
     },
     {
       "id": "pr-4640-1e944de518a5-9078e33a98fe",
