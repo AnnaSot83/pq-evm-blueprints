@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib QUIC frame allowed packet exact frontier: every frame in 1-RTT, Initial and Handshake iff, 0-RTT exclusions iff, 0 hypotheses",
       "targets": "EthLib.Networking.Quic.Frame.Frame EthLib.Networking.Quic.Frame.Frame.allowed EthLib.Networking.Quic.Packet.PacketType.oneRtt EthLib.Networking.Quic.Packet.PacketType.initial EthLib.Networking.Quic.Frame.Frame.padding",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4761-fd218ecff062-560f109bf13e.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50972937073",
-      "updatedAt": "2026-12-22T07:20:13.713Z",
+      "updatedAt": "2026-12-22T07:20:19.927Z",
       "commentId": 7905192950,
       "githubAuthorId": 280231445,
       "prCreatedAt": "2026-12-21T07:39:16Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T07:20:19.927Z"
     },
     {
       "id": "pr-4764-4d029bda4fba-263c52467f36",
