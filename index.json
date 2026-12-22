@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Transition configuration decoder accepts an extra null field, rejects extra non-null and null required fields",
       "targets": "EthLib.Engine.TransitionConfiguration EthLib.Engine.transitionConfigurationFields EthLib.Engine.Json.Decode EthLib.Engine.transitionConfigurationOfJson EthLib.Serialization.JsonRpc.quantityJson",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4486-467a78dcad7d-b4a701c919e0.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/51016882156",
-      "updatedAt": "2026-12-22T14:36:30.623Z",
+      "updatedAt": "2026-12-22T14:36:36.798Z",
       "commentId": 7954108271,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-20T07:18:23Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T14:36:36.798Z"
     },
     {
       "id": "pr-4915-8203a9465638-179ce0ff2bfd",
