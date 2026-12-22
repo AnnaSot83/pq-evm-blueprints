@@ -1,6 +1,82 @@
 {
   "entries": [
     {
+      "id": "pr-4741-7c980dbc86f9-294bab479556",
+      "contract": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-evm-blueprints",
+      "pr": 4741,
+      "head": "7c980dbc86f94d86f0072fa3aab3991931e1b74a",
+      "wallet": "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05",
+      "policy": "6504cc88f7cc8deded79537d689cf04199d62fd8b2262e92f6ae7ae0ff33160c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "When do PeerDAS column replies admit a unique valid by-range join?",
+      "targets": "EthLib.Consensus.Preset EthLib.Consensus.Config EthLib.Consensus.DataColumnSidecarsByRangeRequest EthLib.Consensus.ResponseSidecar EthLib.Consensus.Slot EthLib.Consensus.DataColumnSidecarsByRangeRequest.startSlot",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5295",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5295",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "915",
+        "total_award_budgets": "397000",
+        "total_awarded": "396105",
+        "total_impact_points": "7387",
+        "total_initial_points": "388718",
+        "total_note_points": "12000",
+        "total_reserved_points": "895",
+        "total_returned_points": "74893",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-4741-7c980dbc86f9-294bab479556",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-1765-f4a03b7a4cc6-d743b9616864",
+            "points": "15",
+            "reason_excerpt": "The proof body calls ByRangeCensus.result in actual_length. It uses the exact length equation (reply length = number of served slots times distinct requested columns) to show the necessity of the joint capacity test. That use is real and the result is not decorative. It is a single lemma application feeding one direction of the theorem. The count equation is also fairly close to the validator's own structure, so it could be re-derived with moderate effort. This is useful but replaceable known infrastructure, so band 1.",
+            "reason_hash": "b45d3668d64c1cb1ff982737e4f02bb2a23b4a826db02a76de6d22a69a65e4c0"
+          },
+          {
+            "band": 2,
+            "id": "pr-4177-2d7d6b29b8a2-af20da279ce3",
+            "points": "30",
+            "reason_excerpt": "The proof uses groupBySlot_exact_frontier.1 in the `shape` lemma. It shows that the actual groupBySlot of the constructed row expansion equals the stripes, including the empty case. That is the key step for validating the reconstructed reply in `accept`, and it is also reused in actual_length. The sufficiency direction and the uniqueness/rebuild argument both depend on it. Without it the downstream proof would need its own maximal-run argument. The dependency is known mathematics, so the credit is infrastructure-level. It is nonetheless more than routine, so band 2.",
+            "reason_hash": "4aae20aed80c2f2c112c2f27171f74ce39e8c269bfcb5308f6bcf8b3bdfb68eb"
+          }
+        ],
+        "reason": "Both eligible dependencies are used in the proof body of SidecarJoin.result, which was independently verified. The use is substantive and not citation-only. Neither dependency is the main discovery. The downstream result's new content is the single-column criterion, the projection/restriction and cover arguments, and the converse validity test. Awards reflect actual mathematical use only, with no weight given to identity or wallet arrangements. The total is 3 bands (1 + 2), within the global ceiling."
+      },
+      "dependencies": [
+        "pr-1765-f4a03b7a4cc6-d743b9616864",
+        "pr-4177-2d7d6b29b8a2-af20da279ce3"
+      ],
+      "report": "reports/pr-4741-7c980dbc86f9-294bab479556.json",
+      "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50972937073",
+      "updatedAt": "2026-12-22T07:12:35.054Z",
+      "commentId": 7902446743,
+      "githubAuthorId": 5450545,
+      "prCreatedAt": "2026-12-21T05:18:41Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T07:06:30.122Z"
+    },
+    {
       "id": "pr-4760-14b6025b444d-5d8f650d14e0",
       "contract": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
       "chainId": 61999,
@@ -83,82 +159,6 @@
       "githubAuthorId": 280231445,
       "prCreatedAt": "2026-12-21T07:39:16Z",
       "needsResume": true
-    },
-    {
-      "id": "pr-4741-7c980dbc86f9-294bab479556",
-      "contract": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-evm-blueprints",
-      "pr": 4741,
-      "head": "7c980dbc86f94d86f0072fa3aab3991931e1b74a",
-      "wallet": "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05",
-      "policy": "6504cc88f7cc8deded79537d689cf04199d62fd8b2262e92f6ae7ae0ff33160c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "When do PeerDAS column replies admit a unique valid by-range join?",
-      "targets": "EthLib.Consensus.Preset EthLib.Consensus.Config EthLib.Consensus.DataColumnSidecarsByRangeRequest EthLib.Consensus.ResponseSidecar EthLib.Consensus.Slot EthLib.Consensus.DataColumnSidecarsByRangeRequest.startSlot",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "5295",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "5295",
-        "problem": "pq-evm-blueprints",
-        "returned_points": "915",
-        "total_award_budgets": "397000",
-        "total_awarded": "396105",
-        "total_impact_points": "7387",
-        "total_initial_points": "388718",
-        "total_note_points": "12000",
-        "total_reserved_points": "895",
-        "total_returned_points": "74893",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-4741-7c980dbc86f9-294bab479556",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-1765-f4a03b7a4cc6-d743b9616864",
-            "points": "15",
-            "reason_excerpt": "The proof body calls ByRangeCensus.result in actual_length. It uses the exact length equation (reply length = number of served slots times distinct requested columns) to show the necessity of the joint capacity test. That use is real and the result is not decorative. It is a single lemma application feeding one direction of the theorem. The count equation is also fairly close to the validator's own structure, so it could be re-derived with moderate effort. This is useful but replaceable known infrastructure, so band 1.",
-            "reason_hash": "b45d3668d64c1cb1ff982737e4f02bb2a23b4a826db02a76de6d22a69a65e4c0"
-          },
-          {
-            "band": 2,
-            "id": "pr-4177-2d7d6b29b8a2-af20da279ce3",
-            "points": "30",
-            "reason_excerpt": "The proof uses groupBySlot_exact_frontier.1 in the `shape` lemma. It shows that the actual groupBySlot of the constructed row expansion equals the stripes, including the empty case. That is the key step for validating the reconstructed reply in `accept`, and it is also reused in actual_length. The sufficiency direction and the uniqueness/rebuild argument both depend on it. Without it the downstream proof would need its own maximal-run argument. The dependency is known mathematics, so the credit is infrastructure-level. It is nonetheless more than routine, so band 2.",
-            "reason_hash": "4aae20aed80c2f2c112c2f27171f74ce39e8c269bfcb5308f6bcf8b3bdfb68eb"
-          }
-        ],
-        "reason": "Both eligible dependencies are used in the proof body of SidecarJoin.result, which was independently verified. The use is substantive and not citation-only. Neither dependency is the main discovery. The downstream result's new content is the single-column criterion, the projection/restriction and cover arguments, and the converse validity test. Awards reflect actual mathematical use only, with no weight given to identity or wallet arrangements. The total is 3 bands (1 + 2), within the global ceiling."
-      },
-      "dependencies": [
-        "pr-1765-f4a03b7a4cc6-d743b9616864",
-        "pr-4177-2d7d6b29b8a2-af20da279ce3"
-      ],
-      "report": "reports/pr-4741-7c980dbc86f9-294bab479556.json",
-      "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50972937073",
-      "updatedAt": "2026-12-22T07:08:37.077Z",
-      "commentId": 7902446743,
-      "githubAuthorId": 5450545,
-      "prCreatedAt": "2026-12-21T05:18:41Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-22T07:06:30.122Z"
     },
     {
       "id": "pr-4759-5f43d5983a37-31e88a3a693e",
