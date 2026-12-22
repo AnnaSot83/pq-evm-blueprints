@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact EthLib Hegota HASCLAIM instruction frontier: 66-130 read window, word tariff, error precedence, memory growth",
       "targets": "EthLib.Base.U256 EthLib.Execution.Evm.hasClaimReads EthLib.Execution.Evm.hasClaimCost EthLib.Execution.Evm.wordCount EthLib.Base.Fork EthLib.Execution.Evm.Evm EthLib.Execution.Evm.STACK_LIMIT EthLib.Execution.Evm.Evm.stack",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4683-88ea8235c7b9-01953f3798de.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50941615193",
-      "updatedAt": "2026-12-22T03:08:29.455Z",
+      "updatedAt": "2026-12-22T03:08:35.916Z",
       "commentId": 7897060139,
       "githubAuthorId": 280396744,
       "prCreatedAt": "2026-12-20T23:52:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T03:08:35.916Z"
     },
     {
       "id": "pr-4688-943e6fa453c8-0b50a0e4cec9",
