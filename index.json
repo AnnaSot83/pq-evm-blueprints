@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact EthLib epoch-at-slot window frontier: epoch e iff e-th SLOTS_PER_EPOCH window, zero-preset collapse (formal)",
       "targets": "EthLib.Consensus.Preset EthLib.Consensus.Slot EthLib.Consensus.computeEpochAtSlot EthLib.Consensus.Preset.SLOTS_PER_EPOCH",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4695-674af0f3526b-45b2a70da72e.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50941615193",
-      "updatedAt": "2026-12-22T03:45:42.620Z",
+      "updatedAt": "2026-12-22T03:45:48.222Z",
       "commentId": 7898962004,
       "githubAuthorId": 280337780,
       "prCreatedAt": "2026-12-21T01:46:50Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T03:45:48.222Z"
     },
     {
       "id": "pr-4694-ea124895c719-40b78f68eeeb",
