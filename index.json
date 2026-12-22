@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-4819-37c591f279e4-c303d6068129",
+      "contract": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-evm-blueprints",
+      "pr": 4819,
+      "head": "37c591f279e4acc99e0e9f15440f0efd7b22f19e",
+      "wallet": "0x507Cb71FC9f2a5f2452FA34461587B8EAE10A408",
+      "policy": "6504cc88f7cc8deded79537d689cf04199d62fd8b2262e92f6ae7ae0ff33160c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "title": "Submission PR #4819",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-4819-37c591f279e4-c303d6068129.json",
+      "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50987193195",
+      "updatedAt": "2026-12-22T09:56:59.870Z",
+      "commentId": 7910255062,
+      "githubAuthorId": 153964677,
+      "prCreatedAt": "2026-12-21T11:15:19Z",
+      "needsResume": true
+    },
+    {
       "id": "pr-4818-5440fd3deebb-47dedeb83ed8",
       "contract": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
       "chainId": 61999,
