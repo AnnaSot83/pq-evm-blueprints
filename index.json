@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib relay delivered-payloads query exact: sortBy value order, stability, idempotence and filter seam (formal)",
       "targets": "EthLib.Consensus.RelayApi.BidTraceV2 EthLib.Consensus.RelayApi.DeliveredFilter EthLib.Consensus.RelayApi.sortBy EthLib.Consensus.RelayApi.OrderBy.ascending EthLib.Consensus.RelayApi.OrderBy.descending EthLib.Base.U256",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4845-ece466124b3f-f5fc6dd0778b.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50987193195",
-      "updatedAt": "2026-12-22T11:26:34.052Z",
+      "updatedAt": "2026-12-22T11:26:41.687Z",
       "commentId": 7912611358,
       "githubAuthorId": 280390123,
       "prCreatedAt": "2026-12-21T12:50:23Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T11:26:41.687Z"
     },
     {
       "id": "pr-4842-10d019b175f9-fbb895e47496",
