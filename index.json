@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact EthLib EIP-7685 RequestType byte frontier: injective code, image exactly 0 to 6, order is constructor order",
       "targets": "EthLib.Base.RequestType EthLib.Base.RequestType.toByte EthLib.Base.RequestType.ctorIdx lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4901-dea4bf0b75d0-699c572a2887.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/51016882156",
-      "updatedAt": "2026-12-22T14:22:19.116Z",
+      "updatedAt": "2026-12-22T14:22:25.005Z",
       "commentId": 7917464717,
       "githubAuthorId": 283381782,
       "prCreatedAt": "2026-12-21T15:35:38Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T14:22:25.005Z"
     },
     {
       "id": "pr-4903-e6029f43b37e-9a4600789098",
