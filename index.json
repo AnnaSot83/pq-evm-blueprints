@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact first-failure intake classification for EthLib testing_buildBlockV1 / testing_commitBlockV1 (Engine/Testing.lean)",
       "targets": "EthLib.Serialization.JsonRpc.RpcError EthLib.Engine.BuildBlockParams EthLib.Engine.buildBlockParams EthLib.Serialization.JsonRpc.RpcError.invalidParams EthLib.Base.Hash32 EthLib.Execution.Rpc.ChainView.readParam EthLib.Execution.Rpc.hash32",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4666-8e8adf359589-5472a3f6a063.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50930560824",
-      "updatedAt": "2026-12-22T01:41:09.271Z",
+      "updatedAt": "2026-12-22T01:41:26.640Z",
       "commentId": 7894762352,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-20T21:15:01Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T01:41:26.640Z"
     },
     {
       "id": "pr-4661-349588c4f599-c35fc45cc861",
