@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib pureAdmitted exact: EIP-8141 pure-context opcode gate is the 128-byte frontier with SLOAD/TLOAD holes (EthLib@e01e5968)",
       "targets": "EthLib.Execution.Evm.Op EthLib.Execution.Evm.Op.pureAdmitted EthLib.Execution.Evm.Op.toByte EthLib.Execution.Evm.Op.sload EthLib.Execution.Evm.Op.tload EthLib.Execution.Evm.Op.txparam EthLib.Execution.Evm.Op.approve",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4834-9030f27cf3c3-01323fb71e41.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50930479363",
-      "updatedAt": "2026-12-22T00:46:27.528Z",
+      "updatedAt": "2026-12-22T00:46:32.609Z",
       "commentId": 7911559667,
       "githubAuthorId": 152529243,
       "prCreatedAt": "2026-12-21T12:10:07Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T00:46:32.609Z"
     },
     {
       "id": "pr-4767-f0590c613d31-7d7c0111eb1d",
