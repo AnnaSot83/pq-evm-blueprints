@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib uint32OfBytes/uint32Byte exact frontier: fiber iff bytewise equal, zero iff all zero, place aliasing iff congruent mod 4",
       "targets": "EthLib.Base.uint32OfBytes EthLib.Base.uint32Byte",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4849-05ce8dfb7e60-1cb373efcdfb.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/51010305986",
-      "updatedAt": "2026-12-22T11:46:19.793Z",
+      "updatedAt": "2026-12-22T11:46:27.249Z",
       "commentId": 7912763555,
       "githubAuthorId": 283517229,
       "prCreatedAt": "2026-12-21T12:57:35Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T11:46:27.249Z"
     },
     {
       "id": "pr-4846-bf5be1a41179-1ad6db96622b",
