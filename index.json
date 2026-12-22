@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Fork-choice weighted-node order exact frontier over EthLib: weight, then root bytes, then payload tiebreaker; equal keys keep first",
       "targets": "EthLib.Consensus.WeightedNode EthLib.Consensus.compareWeighted Ordering.lt EthLib.Consensus.Gwei EthLib.Consensus.WeightedNode.weight EthLib.Consensus.Root EthLib.Consensus.ForkChoiceNode.root EthLib.Consensus.WeightedNode.node",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4677-4099a4b967fc-706b74ead719.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50941615193",
-      "updatedAt": "2026-12-22T02:41:03.576Z",
+      "updatedAt": "2026-12-22T02:41:09.356Z",
       "commentId": 7896040877,
       "githubAuthorId": 280344240,
       "prCreatedAt": "2026-12-20T22:43:16Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T02:41:09.356Z"
     },
     {
       "id": "pr-4679-7a8178463f61-346eca416a93",
