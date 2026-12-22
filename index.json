@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib's eth_simulate accepts exactly the legal sets of precompile moves",
       "targets": "EthLib.Base.Fork EthLib.Base.Address EthLib.Execution.Rpc.AccountOverride EthLib.Serialization.JsonRpc.RpcError EthLib.Execution.Rpc.checkMoves EthLib.Execution.Rpc.precompileMoves EthLib.Execution.Transactions.precompileAddresses",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4773-2d1e0b7a7e77-3365b6568dbb.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50972937073",
-      "updatedAt": "2026-12-22T08:29:50.251Z",
+      "updatedAt": "2026-12-22T08:29:55.877Z",
       "commentId": 7906340572,
       "githubAuthorId": 19184636,
       "prCreatedAt": "2026-12-21T08:31:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T08:29:55.877Z"
     },
     {
       "id": "pr-4799-9a387bc17a6d-c6c7c06f5209",
