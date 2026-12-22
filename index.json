@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Electra proposer draw acceptance count exact frontier: min(65536, b*65535/M+1) accepting values, 1024 at 32 ETH mainnet",
       "targets": "EthLib.Consensus.Preset EthLib.Base.Fork EthLib.Base.Fork.instLE EthLib.Base.Fork.pectra EthLib.Consensus.Gwei EthLib.Base.Bytes32 EthLib.Consensus.AccessorError EthLib.Consensus.drawAccepts",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4814-c3439e8c82f7-d06a65759f8f.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50987193195",
-      "updatedAt": "2026-12-22T09:38:42.654Z",
+      "updatedAt": "2026-12-22T09:38:48.324Z",
       "commentId": 7909695575,
       "githubAuthorId": 280332885,
       "prCreatedAt": "2026-12-21T10:52:11Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T09:38:48.324Z"
     },
     {
       "id": "pr-4812-e58586513b6f-a168dcf07b08",
