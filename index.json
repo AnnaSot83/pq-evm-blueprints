@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib deposit field reader exact frontier: field split law, zero-window iff, full-window word injectivity",
       "targets": "EthLib.Execution.Blocks.fieldAt EthLib.Execution.Blocks.wordAt",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4693-e377d160b3c3-d028a1fc2b29.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50941615193",
-      "updatedAt": "2026-12-22T03:36:59.735Z",
+      "updatedAt": "2026-12-22T03:37:06.711Z",
       "commentId": 7898918038,
       "githubAuthorId": 283517229,
       "prCreatedAt": "2026-12-21T01:44:19Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T03:37:06.711Z"
     },
     {
       "id": "pr-4694-ea124895c719-40b78f68eeeb",
