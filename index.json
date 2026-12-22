@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Relay servable exact dichotomy: pre-Deneb unconditional, from Deneb bid value equals registered-recipient payment net of withdrawals (EthLib@e01e5968)",
       "targets": "EthLib.Consensus.Preset EthLib.Base.Fork EthLib.Consensus.SubmitBlockRequest EthLib.Consensus.HasBuilderApi EthLib.Consensus.ValidatorRegistrationV1 EthLib.Base.U256 EthLib.Consensus.SubmitBlockRequest.servable EthLib.Base.Fork.instLT",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4898-9e818cbc1c09-56cf4f002c0d.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/51016882156",
-      "updatedAt": "2026-12-22T14:09:28.652Z",
+      "updatedAt": "2026-12-22T14:09:34.413Z",
       "commentId": 7916987532,
       "githubAuthorId": 322332735,
       "prCreatedAt": "2026-12-21T15:19:14Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T14:09:34.413Z"
     },
     {
       "id": "pr-4900-f14592e31c8f-a311f69c5ecf",
