@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact deposit-contract call frontier over pinned EthLib: first-failure gates, unreachable noLevel, success iff (formal)",
       "targets": "EthLib.Consensus.DepositContract EthLib.Consensus.DepositCall EthLib.Consensus.DepositCall.pubkey EthLib.Consensus.DepositContractError EthLib.Consensus.DepositEvent EthLib.Consensus.DepositContract.deposit",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4839-127bfd538329-f3f6ed72924e.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50987193195",
-      "updatedAt": "2026-12-22T11:06:39.182Z",
+      "updatedAt": "2026-12-22T11:06:45.303Z",
       "commentId": 7912452704,
       "githubAuthorId": 280341575,
       "prCreatedAt": "2026-12-21T12:38:21Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T11:06:45.303Z"
     },
     {
       "id": "pr-4837-c81398e5f52b-f6ea0420cb80",
