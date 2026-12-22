@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EIP-197/EIP-1108 alt_bn128 ecpairing exact frontier: Istanbul gas, error precedence, decodePair, and pair localization",
       "targets": "EthLib.Base.Fork GE.ge EthLib.Base.Fork.instLE EthLib.Base.Fork.istanbul EthLib.Execution.Evm.Precompiles.AltBn128.ecpairingGas EthLib.Execution.Evm.Precompiles.AltBn128.AltBn128Error EthLib.Execution.Evm.Precompiles.AltBn128.ecpairing",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4854-804eab6ab459-90550715fc7e.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/51010305986",
-      "updatedAt": "2026-12-22T12:00:56.424Z",
+      "updatedAt": "2026-12-22T12:01:02.286Z",
       "commentId": 7913208697,
       "githubAuthorId": 180000264,
       "prCreatedAt": "2026-12-21T13:12:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T12:01:02.286Z"
     },
     {
       "id": "pr-4852-9b431cecbc0b-7971a0e07231",
