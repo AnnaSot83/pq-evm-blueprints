@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EIP-8141 protocol verifier input admission exact: proveProtocolInput iff 131-byte secp256k1 or 6854-byte leanSPHINCS input at tariff",
       "targets": "EthLib.Execution.Evm.ProofVerifiers EthLib.Base.Address EthLib.Execution.Evm.proveProtocolInput EthLib.Execution.FrameTransactions.SECP256K1_VERIFIER EthLib.Base.Bytes32 EthLib.Execution.Evm.secp256k1InputParts",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4746-ec6784eb847a-bd1dddc9d4fa.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50972937073",
-      "updatedAt": "2026-12-22T06:11:30.355Z",
+      "updatedAt": "2026-12-22T06:11:39.732Z",
       "commentId": 7902748067,
       "githubAuthorId": 282210887,
       "prCreatedAt": "2026-12-21T05:35:31Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T06:11:39.732Z"
     },
     {
       "id": "pr-4730-2bcd271c53e8-c2546a5255fe",
