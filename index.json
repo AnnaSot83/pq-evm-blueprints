@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib attestation data index exact: 0 everywhere, 1 iff Glamsterdam on, valid-index cardinality",
       "targets": "EthLib.Base.Fork EthLib.Consensus.CommitteeIndex EthLib.Consensus.isValidDataIndex EthLib.Base.Fork.instLE EthLib.Base.Fork.glamsterdam EthLib.Networking.Gossip.ValidationResult EthLib.Consensus.dataIndexOutcome",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4801-c7a82949c394-0768ff32d985.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50972937073",
-      "updatedAt": "2026-12-22T08:58:07.472Z",
+      "updatedAt": "2026-12-22T08:58:14.578Z",
       "commentId": 7907955334,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-21T09:40:39Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T08:58:14.578Z"
     },
     {
       "id": "pr-4778-2f997b0c55a8-cfcb2c47bedc",
