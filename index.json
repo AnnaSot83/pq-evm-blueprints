@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact Eth1 pending deposit count frontier over EthLib",
       "targets": "EthLib.Consensus.Preset EthLib.Base.Fork EthLib.Consensus.BeaconState EthLib.Base.Fork.instLE EthLib.Base.Fork.pectra EthLib.Base.Fork.instLT EthLib.Base.Fork.fusaka EthLib.Base.Fork.hegota EthLib.Consensus.getEth1PendingDepositCount",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4824-dfecf2b079e0-982c0bf5a457.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50987193195",
-      "updatedAt": "2026-12-22T10:29:48.328Z",
+      "updatedAt": "2026-12-22T10:29:55.661Z",
       "commentId": 7910697918,
       "githubAuthorId": 280340445,
       "prCreatedAt": "2026-12-21T11:34:13Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T10:29:55.661Z"
     },
     {
       "id": "pr-4790-c7e34faf2233-eb9be0636723",
