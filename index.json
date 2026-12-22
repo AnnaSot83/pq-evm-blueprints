@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Keymanager key listing exact frontier: listing erases exactly the secret keys, listed keys classified, repeats iff triples repeat",
       "targets": "EthLib.Consensus.KeymanagerApi.KeyState EthLib.Consensus.KeymanagerApi.ListedKey EthLib.Consensus.KeymanagerApi.listKeys EthLib.Cryptography.Bls.BLSPubkey EthLib.Consensus.KeymanagerApi.LocalKey",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4738-9641d377c0d9-b23718fa40a6.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50930479363",
-      "updatedAt": "2026-12-22T00:41:54.030Z",
+      "updatedAt": "2026-12-22T00:42:01.850Z",
       "commentId": 7902359780,
       "githubAuthorId": 280219669,
       "prCreatedAt": "2026-12-21T05:14:54Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T00:42:01.850Z"
     },
     {
       "id": "pr-4834-9030f27cf3c3-01323fb71e41",
