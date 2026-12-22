@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "id": "pr-4741-7c980dbc86f9-294bab479556",
+      "contract": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-evm-blueprints",
+      "pr": 4741,
+      "head": "7c980dbc86f94d86f0072fa3aab3991931e1b74a",
+      "wallet": "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05",
+      "policy": "6504cc88f7cc8deded79537d689cf04199d62fd8b2262e92f6ae7ae0ff33160c",
+      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "When do PeerDAS column replies admit a unique valid by-range join?",
+      "targets": "EthLib.Consensus.Preset EthLib.Consensus.Config EthLib.Consensus.DataColumnSidecarsByRangeRequest EthLib.Consensus.ResponseSidecar EthLib.Consensus.Slot EthLib.Consensus.DataColumnSidecarsByRangeRequest.startSlot",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-1765-f4a03b7a4cc6-d743b9616864",
+        "pr-4177-2d7d6b29b8a2-af20da279ce3"
+      ],
+      "report": "reports/pr-4741-7c980dbc86f9-294bab479556.json",
+      "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50972937073",
+      "updatedAt": "2026-12-22T07:03:00.306Z",
+      "commentId": 7902446743,
+      "creditDueAt": 1797923011805,
+      "githubAuthorId": 5450545,
+      "prCreatedAt": "2026-12-21T05:18:41Z",
+      "needsResume": true
+    },
+    {
       "id": "pr-4760-14b6025b444d-5d8f650d14e0",
       "contract": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
       "chainId": 61999,
@@ -24,35 +54,6 @@
       "commentId": 7905024831,
       "githubAuthorId": 94739453,
       "prCreatedAt": "2026-12-21T07:31:45Z",
-      "needsResume": true
-    },
-    {
-      "id": "pr-4741-7c980dbc86f9-294bab479556",
-      "contract": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-evm-blueprints",
-      "pr": 4741,
-      "head": "7c980dbc86f94d86f0072fa3aab3991931e1b74a",
-      "wallet": "0xe4f50527a7B3CD3e0049be1AFCd2A1182917Ad05",
-      "policy": "6504cc88f7cc8deded79537d689cf04199d62fd8b2262e92f6ae7ae0ff33160c",
-      "protocolCommit": "da044c0f7b80e61da5d03305fd5391083ab82a94",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "When do PeerDAS column replies admit a unique valid by-range join?",
-      "targets": "EthLib.Consensus.Preset EthLib.Consensus.Config EthLib.Consensus.DataColumnSidecarsByRangeRequest EthLib.Consensus.ResponseSidecar EthLib.Consensus.Slot EthLib.Consensus.DataColumnSidecarsByRangeRequest.startSlot",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-1765-f4a03b7a4cc6-d743b9616864",
-        "pr-4177-2d7d6b29b8a2-af20da279ce3"
-      ],
-      "report": "reports/pr-4741-7c980dbc86f9-294bab479556.json",
-      "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50972937073",
-      "updatedAt": "2026-12-22T07:02:20.974Z",
-      "commentId": 7902446743,
-      "githubAuthorId": 5450545,
-      "prCreatedAt": "2026-12-21T05:18:41Z",
       "needsResume": true
     },
     {
