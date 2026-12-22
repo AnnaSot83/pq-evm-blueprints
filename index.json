@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib EIP-8037 StateGasMeter nested-call lifecycle exact: enter/cancel, absorb repayment, rollback fixed points",
       "targets": "EthLib.Execution.Evm.StateGasMeter EthLib.Execution.Evm.StateGasMeter.cancel EthLib.Execution.Evm.StateGasMeter.CallMeters.caller EthLib.Execution.Evm.StateGasMeter.enter EthLib.Execution.Evm.StateGasMeter.CallMeters.child",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4803-5dfd9086e834-35ff6e45d0e7.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50987193195",
-      "updatedAt": "2026-12-22T09:16:59.299Z",
+      "updatedAt": "2026-12-22T09:17:10.022Z",
       "commentId": 7908017961,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-21T09:43:23Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T09:17:10.022Z"
     },
     {
       "id": "pr-4784-afa9126c62fb-6626e0ef6277",
