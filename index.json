@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib discv5 keeps every unanswered request: the one node store with no bound, no eviction and no time of sending",
       "targets": "EthLib.Networking.Discv5.LocalNode EthLib.Networking.Discv5.Randoms EthLib.Networking.Discv5.NodeId EthLib.Cryptography.Aes.Key EthLib.Cryptography.Aes.KeySize.aes128 EthLib.Networking.Discv5.Endpoint EthLib.Networking.Discv5.SessionError",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4789-b178663f5844-48fb7b2d9505.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50987193195",
-      "updatedAt": "2026-12-22T10:12:22.655Z",
+      "updatedAt": "2026-12-22T10:12:29.363Z",
       "commentId": 7907149243,
       "githubAuthorId": 19184636,
       "prCreatedAt": "2026-12-21T09:08:38Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T10:12:29.363Z"
     },
     {
       "id": "pr-4819-37c591f279e4-c303d6068129",
