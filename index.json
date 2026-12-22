@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Beacon committee subscriptions custody requirement exact frontier: attached validators once each, empty request base requirement, error provenance (formal)",
       "targets": "EthLib.Consensus.Preset EthLib.Base.Fork EthLib.Consensus.Config EthLib.Consensus.BeaconState EthLib.Consensus.BeaconApi.BeaconCommitteeSubscription EthLib.Consensus.ValidatorIndex EthLib.Consensus.BeaconApi.subscribedValidators",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4673-5ce7ad79fe34-f5463fdc94d5.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50941615193",
-      "updatedAt": "2026-12-22T02:15:32.031Z",
+      "updatedAt": "2026-12-22T02:15:37.705Z",
       "commentId": 7895523569,
       "githubAuthorId": 280390562,
       "prCreatedAt": "2026-12-20T22:05:12Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T02:15:37.705Z"
     },
     {
       "id": "pr-4669-c9aecd28d169-f5dd4deb2788",
