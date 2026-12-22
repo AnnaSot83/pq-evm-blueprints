@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "EthLib ERC-2335 keystore KDF cost model exact law: block counts, memory and work of PBKDF2 and scrypt, and the least admitting limits",
       "targets": "EthLib.Cryptography.Keystore.shaBlocks EthLib.Cryptography.Keystore.hmacBlocks EthLib.Cryptography.Keystore.pbkdf2Blocks EthLib.Cryptography.Keystore.Kdf.memory EthLib.Cryptography.Keystore.Kdf.pbkdf2 EthLib.Cryptography.Keystore.Kdf.scrypt",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4819-37c591f279e4-c303d6068129.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50987193195",
-      "updatedAt": "2026-12-22T10:09:54.288Z",
+      "updatedAt": "2026-12-22T10:10:02.665Z",
       "commentId": 7910255062,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-21T11:15:19Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T10:10:02.665Z"
     },
     {
       "id": "pr-4789-b178663f5844-48fb7b2d9505",
