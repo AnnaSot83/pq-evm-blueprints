@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Exact EthLib multistream-select 1.0 decode classification and unconditional na self-agreement desync frontier",
       "targets": "EthLib.Networking.Libp2p.Multistream.MultistreamError EthLib.Networking.Libp2p.Multistream.decode EthLib.Networking.Encoding.Uvarint.UvarintError EthLib.Networking.Encoding.Uvarint.decode EthLib.Networking.Libp2p.Multistream.newline",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4643-cd22a482f42e-8905a4fe70e3.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50930479363",
-      "updatedAt": "2026-12-22T00:14:15.767Z",
+      "updatedAt": "2026-12-22T00:14:20.772Z",
       "commentId": 7892755144,
       "githubAuthorId": 145923363,
       "prCreatedAt": "2026-12-20T19:07:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T00:14:20.772Z"
     },
     {
       "id": "pr-4641-6e82e873c575-b8c40b4ee0be",
