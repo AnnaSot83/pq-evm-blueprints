@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "ePBS builder auction Nash frontier exact: equilibrium classification with EthLib bid-value anchor",
       "targets": "Max.max EthLib.Consensus.Preset EthLib.Base.Fork EthLib.Consensus.ExecutionPayloadBid EthLib.Consensus.ExecutionPayloadBid.value ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4698-86f3a2c6fac9-cc75da94d6f5.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/50941615193",
-      "updatedAt": "2026-12-22T04:02:32.263Z",
+      "updatedAt": "2026-12-22T04:02:37.888Z",
       "commentId": 7899403621,
       "githubAuthorId": 282217503,
       "prCreatedAt": "2026-12-21T02:14:37Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-22T04:02:37.888Z"
     },
     {
       "id": "pr-4667-d685b11667c7-ffec62eaa743",
