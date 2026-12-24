@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "problem": "pq-evm-blueprints",
+  "kind": "lemma",
+  "title": "Exact worst-case BaseX encoding length with an explicit maximizing input",
+  "claim": "For every EthLib BaseX alphabet A with radix r satisfying 2 <= r <= 256, every byte list of length m encodes to at most k characters if and only if 256^m <= r^k. Moreover, every byte list has encoded length at most that of the equally long list consisting entirely of byte 255. The theorem includes empty inputs and leading zero preservation, without requiring a lawful alphabet assumption.",
+  "novelty": "The result strengthens the existing conservative length_encodeList_le bound to an exact universal criterion with explicit attainment. The proof combines a radix-power bound for digits, induction over leading zero bytes, the big-endian numerical bound, and an all-255 witness whose numerical value is exactly 256^m minus one. The radix restriction controls the cost of preserving leading zero bytes. Unlike results about individual digits or numerical conversion alone, the theorem covers the complete byte-list encoding operation.",
+  "prior_art": [
+    {
+      "reference": "ethereum/EthLib@e01e59681bcd8bafc31f57d379922995829e2a2c, EthLib.Networking.Proofs.Encoding.BaseX",
+      "relationship": "The existing length_encodeList_le theorem provides a conservative bound. This result establishes necessity, sufficiency and attainment for the sharper universal bound."
+    },
+    {
+      "reference": "ethereum/EthLib@e01e59681bcd8bafc31f57d379922995829e2a2c, EthLib.Base.Proofs.ByteOrder",
+      "relationship": "Existing big-endian conversion lemmas provide the numerical bound and the recurrence used for the maximizing input."
+    },
+    {
+      "reference": "MuncleUscles/pq-evm-blueprints PR #4541",
+      "relationship": "This establishes the exact length frontier of BaseX digits. The present contribution proves the complete encodeList bound, including leading zeros and an explicit maximizing byte list. A related digits power inequality is proved locally."
+    },
+    {
+      "reference": "MuncleUscles/pq-evm-blueprints PRs #4659 and #4920",
+      "relationship": "These concern alphabet round trips, accumulator laws and error positions, rather than the exact universal encoded length of fixed-size byte lists."
+    },
+    {
+      "reference": "MuncleUscles/pq-evm-blueprints PRs #4748 and #5060",
+      "relationship": "These concern single-digit saturation and codec behavior for Base36 and Base58. Neither inspected statement establishes the proposed byte-list length criterion."
+    }
+  ],
+  "research_direction": "Exact output-length bounds for EthLib networking encodings",
+  "provenance": {
+    "mode": "extension",
+    "sources": [],
+    "discovery_basis": "The contribution extends the pinned EthLib BaseX and ByteOrder libraries. A targeted originality audit on 24 December 2026 compared the existing library statements and selected Blueprints pull requests, including the related digits length frontier. The proof uses no credited bundle dependencies. The search found no direct duplicate of the complete encodeList result, but incomplete indexes, pending work and later changes may contain related results."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/ethlib-basex-encode-list-exact-worst-case.json",
+    "reproduce": "With pnp.fun at da044c0f7b80e61da5d03305fd5391083ab82a94 and Blueprints Policy v7, run pnp check research/submissions/ethlib-basex-encode-list-exact-worst-case.json for static checks. Use the same command with --lean for isolated independent kernel verification. Inspect Contribution.encodeList_exact_worst_case in the artifact namespace."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xd46b4f6D8D2A0A88232a4569a2553d9b66eFc9C3",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "AnnaSot83 directed the research, selected the candidate and organized local verification under the PureNodes-Agent project identity. ChatGPT assisted with candidate analysis, mathematical proof development, Lean source and submission preparation. Codex was not used for Mission 13."
+  },
+  "limitations": "The theorem concerns character-list length, not necessarily UTF-8 byte length. It assumes radix at most 256 and does not establish alphabet validity, decoding correctness, execution cost or a concrete memory allocation implementation. It strengthens an existing formal specification and does not claim an implementation defect or cryptographic vulnerability."
+}
